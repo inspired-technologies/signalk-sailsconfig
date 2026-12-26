@@ -12,6 +12,7 @@
 - `openapi.json` and `validator.js` are built by `npm install` in a clone (`prepare`) - a fresh clone did not start without a separate `npm run build`
 - CLAUDE.md git- and npm-ignored
 - Plugin logo, shown in the App Store of the SignalK server (`signalk.appIcon`).
+- Release to NPM via npm trusted publishing (OIDC) on a push to `master` - replaces the tag based release with an npm token, stopped by a high advisory in the dependencies (`npm audit`); Teams notification like the other plugins
 
 ## [0.9.8]
 - preRelease v1 - aligning test & CI pre-requisites
