@@ -9,6 +9,7 @@
 - TypeScript 7 as dev dependency, `validator.js` built as CommonJS (ES2022)
 - License: Apache 2.0 as the upstream @signalk/sailsconfiguration (was stated as MIT)
 - Workflows: current action versions, release artifact name fixed (`signalk-sailsconfig-*.tgz`)
+- `openapi.json` and `validator.js` are built by `npm install` in a clone (`prepare`) - a fresh clone did not start without a separate `npm run build`
 - CLAUDE.md git- and npm-ignored
 - Plugin logo, shown in the App Store of the SignalK server (`signalk.appIcon`).
 
